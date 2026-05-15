@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ForHer - Shop</title>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+      margin: 0;
+      font-family: 'Lato', sans-serif;
+      background: #f8f5f2;
+      }
+       
+
+.navbar{
+        width: 92.7%;
+        height: 75px;
+        background: white;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 0 60px;
+
+        position: sticky;
+        top: 0;
+
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+        z-index: 1000;
+        }
+
+.logo{
+    display: flex;
+    align-items:left;
+    gap: 10px;
+}
+
+.logo img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo h2{
+        font-size: 36px;
+    font-family: "Playfair display", serif;
+    font-weight:550;
+    color: #b56b6b;
+}
+
+nav a{
+    margin-left: 35px;
+    text-decoration: none;
+    color: #222;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #c49b63;
+}              
+
+        .products {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px 40px 70px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e7dcc6;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: full;
+            display: block;
+            background: #f0ece4;
+        }
+
+        .card-content {
+            padding: 16px;
+        }
+
+        .category {
+            font-size: 11px;
+            color: #c9a84c;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .details {
+            color: #7a6e64;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .rating {
+            font-size: 13px;
+            color: #c9a84c;
+            margin-bottom: 12px;
+        }
+
+        .price-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 24px;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 13px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .cart-btn,
+        .buy-btn {
+            flex: 1;
+            padding: 8px 5px;
+            border-radius: 5px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cart-btn {
+            background: white;
+            border: 1px solid #c9a84c;
+            color: #c9a84c;
+        }
+
+        .cart-btn:hover {
+            background: #c9a84c;
+            color: white;
+        }
+
+        .buy-btn {
+            background: #1b1713;
+            color: white;
+            border: none;
+        }
+
+        .buy-btn:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 900px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<header class="navbar">
+
+    <div class="logo">
+        <img src="logo.png" alt="logo">
+        <h2>ForHer</h2>
+    </div>
+
+    <nav>
+        <a href="C:\FORHER/index.html"> Home </a>
+        <a href="#">Collection</a>
+        <a href="#">Contact</a>
+    </nav>
+
+</header>
+
+<div class="products">
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/BUTTERFLY.jpeg">
+        <div class="card-content">
+            <div class="category">BRACELET</div>
+            <h3>BRACELET</h3>
+            <div class="details">BUTTERFLY CHARM WITH WINE BEADS</div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹199</div>
+                <div class="old-price">₹299</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/MOONANDSUN.jpeg">
+        <div class="card-content">
+            <div class="category">BRACELET</div>
+            <h3>BRACELET</h3>
+            <div class="details">MOON AND SUN</div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹199</div>
+                <div class="old-price">₹299</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/vintagenecklace.jpeg">
+        <div class="card-content">
+            <div class="category">NECKLACE</div>
+            <h3>PENDENT NECKLACE</h3>
+            <div class="details">VINTAGE NECKLACE WITH BUTTERFLY,CLOCK,ROSE CHARM</div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹399</div>
+                <div class="old-price">₹599</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/BOW.jpeg">
+        <div class="card-content">
+            <div class="category">NECKLACE</div>
+            <h3>ANTI-TARNISH NECKLACE</h3>
+            <div class="details">TRENDING BOW NECKLACE WITH TWO CHAINS </div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹299</div>
+                <div class="old-price">₹499</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/ARMLET1.jpeg">
+        <div class="card-content">
+            <div class="category">AREMLET</div>
+            <h3>ANTI-TARNISH ARMLET</h3>
+            <div class="details">TRENDING SUN ARMLET</div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹299</div>
+                <div class="old-price">₹399</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/BLUEFLOWER.jpeg">
+        <div class="card-content">
+            <div class="category">ARMLET</div>
+            <h3>FLOWER ARMLET</h3>
+            <div class="details">BLUE FLOWER ARMLET</div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹399</div>
+                <div class="old-price">₹599</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/STONEARMLET.jpeg">
+        <div class="card-content">
+            <div class="category">ARMLET</div>
+            <h3>PURPLE STONE ARMLET</h3>
+            <div class="details">PURPLE STONE TUCKED IN SPIRAL SHAPE ARMLET</div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹399</div>
+                <div class="old-price">₹599</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\FORHER\IMAGES/HOOPEARRINGS.jpeg">
+        <div class="card-content">
+            <div class="category">EARRINGS</div>
+            <h3>ANTI-TARNISH EARRINGS</h3>
+            <div class="details">HOOP EARRINGS ANTI-TARNISH FINISH LOOK</div>
+            <div class="rating">★★★★★ (120)</div>
+            <div class="price-row">
+                <div class="price">₹199</div>
+                <div class="old-price">₹299</div>
+            </div>
+            <div class="buttons">
+                <button class="cart-btn">Add Cart</button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+</header>
+</body>
+</html>

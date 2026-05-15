@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ForHer | Luxury MODERN Jewellery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+{
+    margin:90px;
+    padding:60px;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    Background: #fdeeee
+    }
+
+
+
+.navbar{
+    width:86%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 7%;
+    background:#ffffff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 12px rgba(0,0,0,0.05);
+}
+
+
+.logo{
+    display: flex;
+    align-items:left;
+    gap: 32px;
+}
+
+.logo img{
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.logo h2{
+    font-size: 32px;
+    font-family: 'Cormorant Garamond', serif;
+    color: #b56b6b;
+}
+
+.logo{
+    font-size:36px;
+    font-family:'Playfair Display', serif;
+    color:#A05757;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#A05757;
+}
+
+
+
+.hero{
+    height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.30),
+    rgba(0,0,0,0.30)),
+    url("images/banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    padding-left:8%;
+    color:white;
+}
+
+.hero-text{
+    max-width:450px;
+}
+
+.hero-text h1{
+    font-size:22px;
+    line-height:1.1;
+    margin-bottom:20px;
+    font-family:'Playfair Display', serif;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.hero-text button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#e0a8a8;;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-text button:hover{
+    transform:scale(1.05);
+}
+
+
+
+.section-title{
+    text-align:center;
+    margin:90px 0 50px;
+}
+
+.section-title h2{
+    font-size:48px;
+    font-family:'Playfair Display', serif;
+}
+
+.section-title p{
+    color:#777;
+    margin-top:10px;
+}
+
+
+
+.categories{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.category-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:22px;
+}
+
+.category-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.category-card:hover img{
+    transform:scale(1.08);
+}
+
+.category-card h3{
+    position:absolute;
+    bottom:25px;
+    left:25px;
+    color:white;
+    font-size:32px;
+    font-family:'Playfair Display', serif;
+}
+
+
+
+.products{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+      border:1px solid #f3dede;
+      }
+
+.card{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.06);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.price{
+    color:#888;
+    margin-bottom:18px;
+    font-size:17px;
+}
+
+.buttons{
+    display:flex;
+    gap:12px;
+}
+
+.cart-btn,
+.buy-btn{
+    flex:1;
+    padding:12px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.cart-btn{
+    background:white;
+    border:1px solid #e0a8a8;
+    color:#e0a8a8;
+}
+
+.buy-btn{
+    background:#e0a8a8;;
+    border:none;
+    color:white;
+}
+
+.cart-btn:hover,
+.buy-btn:hover{
+    transform:scale(1.03);
+}
+
+
+
+.about{
+    width:90%;
+    margin:120px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:25px;
+}
+
+.about-text h2{
+    font-size:52px;
+    margin-bottom:20px;
+    font-family:'Playfair Display', serif;
+}
+
+.about-text p{
+    color:#666;
+    line-height:1.9;
+    font-size:17px;
+}
+
+
+.reviews{
+    width:90%;
+    margin:50px auto 120px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.review-card{
+    background:white;
+    padding:30px;
+    border-radius:22px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.review-card h4{
+    margin-bottom:15px;
+    color:#d4af37;
+}
+
+.review-card p{
+    color:#666;
+    line-height:1.7;
+}
+
+
+footer{
+    background:#F4C2C2;
+    padding:70px 20px;
+    text-align:center;
+}
+
+footer h2{
+    font-size:45px;
+    color:#d4af37;
+    font-family:'Playfair Display', serif;
+}
+
+footer p{
+    color:#777;
+    margin:15px 0 25px;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#333;
+}
+
+
+
+@media(max-width:950px){
+
+.categories,
+.products,
+.reviews{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+.hero-text h1{
+    font-size:55px;
+}
+
+}
+
+@media(max-width:650px){
+
+.categories,
+.products,
+.reviews{
+    grid-template-columns:1fr;
+}
+
+.hero{
+    height:80vh;
+    padding:20px;
+}
+
+.hero-text h1{
+    font-size:42px;
+}
+
+.navbar{
+    padding:18px 20px;
+}
+
+.nav-links{
+    gap:15px;
+}
+
+.logo{
+    font-size:28px;
+}
+
+.section-title h2{
+    font-size:38px;
+}
+
+.about-text h2{
+    font-size:38px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+
+    <div class="logo">
+    <img src="C:\FORHER\IMAGES/logo.jpeg">
+    <h2>ForHer</h2>
+    </div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="C:\FORHER/product5.html">Shop</a>
+        <a href="#">Collection</a>
+        <a href="#">Contact</a>
+    </div>
+
+</div>
+
+
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Elegant Handmade Jewellery</h1>
+
+        <p>
+            Discover luxurious handmade jewellery crafted with love,
+            elegance and timeless beauty for every woman.
+        </p>
+
+        <button>Shop Collection</button>
+
+    </div>
+
+</section>
+
+
+
+<div class="section-title">
+    <h2>Categories</h2>
+    <p>Explore our premium handmade collection</p>
+</div>
+
+<section class="categories">
+
+    <div class="category-card">
+        <img src="C:\FORHER\IMAGES/white.jpeg">
+        <h3>Necklace</h3>
+    </div>
+
+    <div class="category-card">
+        <img src="C:\FORHER\IMAGES/HOOPEARRINGS.jpeg">
+        <h3>Earrings</h3>
+    </div>
+
+    <div class="category-card">
+        <img src="C:\FORHER\IMAGES/BRACELET1.jpeg">
+        <h3>Bracelets</h3>
+    </div>
+
+</section>
+
+
+
+<div class="section-title">
+    <h2>Best Sellers</h2>
+    <p>Most loved products from ForHer</p>
+</div>
+
+<section class="products">
+
+    <div class="card">
+
+        <img src="C:\FORHER\IMAGES/ARMLET1.jpeg">
+
+        <div class="card-content">
+
+            <h3>ANTI-TARNISH ARMLET</h3>
+
+            <p class="price">299</p>
+
+            <div class="buttons">
+
+                <button class="cart-btn">
+                    Add Cart
+                </button>
+
+                <button class="buy-btn">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="C:\FORHER\IMAGES/necklace2.jpeg">
+
+        <div class="card-content">
+
+            <h3>ANTI-TARNISH NECKLACE</h3>
+
+            <p class="price">₹399</p>
+
+            <div class="buttons">
+
+                <button class="cart-btn">
+                    Add Cart
+                </button>
+
+                <button class="buy-btn">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="C:\FORHER\IMAGES/clover.jpeg">
+
+        <div class="card-content">
+
+            <h3>Crystal Bracelet</h3>
+
+            <p class="price">₹299</p>
+
+            <div class="buttons">
+
+                <button class="cart-btn">
+                    Add Cart
+                </button>
+
+                <button class="buy-btn">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="about">
+
+    <div>
+        <img src="images/about.jpg">
+    </div>
+
+    <div class="about-text">
+
+        <h2>About ForHer</h2>
+
+        <p>
+            ForHer is a luxury handmade jewellery brand designed
+            to celebrate elegance, confidence and beauty.
+            Every piece is carefully crafted to give you a timeless,
+            fashionable and premium experience.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<div class="section-title">
+    <h2>Customer Reviews</h2>
+    <p>What our customers say about us</p>
+</div>
+
+<section class="reviews">
+
+    <div class="review-card">
+
+        <h4>★★★★★</h4>
+
+        <p>
+            Absolutely beautiful jewellery and amazing quality.
+            The packaging felt super luxurious.
+        </p>
+
+    </div>
+
+    <div class="review-card">
+
+        <h4>★★★★★</h4>
+
+        <p>
+            I loved the elegant design and the premium look.
+            Definitely ordering again.
+        </p>
+
+    </div>
+
+    <div class="review-card">
+
+        <h4>★★★★★</h4>
+
+        <p>
+            Perfect handmade accessories for gifting.
+            Everything looked stunning.
+        </p>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <h2>ForHer</h2>
+
+    <p>Luxury Handmade Jewellery Store</p>
+
+    <div class="footer-links">
+
+        <a href="#">Instagram</a>
+
+        <a href="#">WhatsApp</a>
+
+        <a href="#">Contact</a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
